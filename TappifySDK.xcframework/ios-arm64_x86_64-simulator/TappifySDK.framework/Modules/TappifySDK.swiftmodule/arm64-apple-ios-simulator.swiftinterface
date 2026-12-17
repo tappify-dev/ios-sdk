@@ -1,10 +1,9 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
-// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name TappifySDK -package-name tappify_ios
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name TappifySDK -package-name source
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import AuthenticationServices
 import CoreGraphics
-import CoreText
 import Foundation
 import Foundation/*.Bundle*/
 import Foundation/*.ProcessInfo*/
@@ -22,6 +21,15 @@ extension SwiftUICore::View {
   @_Concurrency::MainActor @preconcurrency public func tappifyScreen(_ name: Swift::String) -> some SwiftUICore::View
   
 }
+public enum TappifyBuildType : Swift::Equatable {
+  case live
+  case internalBuild
+  public static func == (a: TappifySDK::TappifyBuildType, b: TappifySDK::TappifyBuildType) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
 public enum TappifyLogLevel : Swift::Int, Swift::Sendable {
   case none
   case error
@@ -36,12 +44,13 @@ public enum Tappify {
   public static var version: Swift::String {
     get
   }
-  public static func start(appKey: Swift::String, apiBaseURL: Foundation::URL = URL(string: "https://api.tappify.ai/api/v1")!, dashboardURL: Foundation::URL = URL(string: "https://app.tappify.ai")!, logLevel: TappifySDK::TappifyLogLevel = .none)
+  public static func start(appKey: Swift::String, apiBaseURL: Foundation::URL = URL(string: "https://api.tappify.ai/api/v1")!, dashboardURL: Foundation::URL = URL(string: "https://app.tappify.ai")!, logLevel: TappifySDK::TappifyLogLevel = .none, buildType: TappifySDK::TappifyBuildType? = nil)
   @discardableResult
   public static func handle(url: Foundation::URL) -> Swift::Bool
   public static func tagScreen(_ name: Swift::String)
 }
 public let TappifySDKVersion: Swift::String
+extension TappifySDK::TappifyBuildType : Swift::Hashable {}
 extension TappifySDK::TappifyLogLevel : Swift::Equatable {}
 extension TappifySDK::TappifyLogLevel : Swift::Hashable {}
 extension TappifySDK::TappifyLogLevel : Swift::RawRepresentable {}
