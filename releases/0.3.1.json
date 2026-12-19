@@ -1,0 +1,9 @@
+{
+  "asset_name": "TappifySDK.xcframework.zip",
+  "asset_sha256": "b77414d3d66026dcf4eed07103767e435cc4bc3a44b698f7355e0866ad428942",
+  "dist_tag": "0.3.1",
+  "framework_tree_sha256": "4f2e783504678720eb3a628e726ec9d67c39615d855f6be8e911003edaed70e8",
+  "schema_version": 1,
+  "tree_hash_algorithm": "sha256(sorted(path_utf8 + NUL + uint64be(size) + bytes))",
+  "version": "0.3.1"
+}

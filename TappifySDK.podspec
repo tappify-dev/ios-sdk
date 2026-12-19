@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name = 'TappifySDK'
-  spec.version = '0.3.0'
+  spec.version = '0.3.1'
   spec.summary = 'Native in-app visual review and feedback for iOS.'
   spec.homepage = 'https://tappify.ai'
   spec.license = { :type => 'Proprietary', :text => 'Copyright Tappify. All rights reserved.' }

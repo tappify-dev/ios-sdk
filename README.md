@@ -1,9 +1,9 @@
-TappifySDK 0.3.0
+TappifySDK 0.3.1
 
-A redesigned review overlay in light and dark: new toolbar, menu, comment mode, pins, composer, crop screen, comment list and detail, reply bar, confirmations and messages. Comment times show again, typing just before a mention keeps the mention, and the overlay uses the system font.
+A bot tagged in a comment now shows its work in the thread: its logo, a progress row with Stop while it runs, and a link to the pull request when it is done. Bots also appear in the mention picker with their logo.
 
-SPM: `.package(url: "https://github.com/tappify-dev/ios-sdk.git", from: "0.3.0")`
+SPM: `.package(url: "https://github.com/tappify-dev/ios-sdk.git", from: "0.3.1")`
 
-CocoaPods: `pod 'TappifySDK', '0.3.0', :git => 'https://github.com/tappify-dev/ios-sdk.git', :tag => '0.3.0'`
+CocoaPods: `pod 'TappifySDK', '0.3.1', :git => 'https://github.com/tappify-dev/ios-sdk.git', :tag => '0.3.1'`
 
-XCFramework SHA256: `227778583e8037e42ae6461a44bea1d69523e0c24288d70c6fe2f785db8fabdf`
+XCFramework SHA256: `b77414d3d66026dcf4eed07103767e435cc4bc3a44b698f7355e0866ad428942`
